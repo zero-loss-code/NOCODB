@@ -1,9 +1,5 @@
 import { ColumnType, FilterType } from './Api';
-import {
-  OrgUserRoles,
-  ProjectRoles,
-  WorkspaceUserRoles,
-} from './enums';
+import { OrgUserRoles, ProjectRoles, WorkspaceUserRoles } from './enums';
 import { PlanTitles } from './payment';
 
 export const enumColors = {
@@ -207,6 +203,7 @@ export enum NcErrorType {
   DUPLICATE_ALIAS = 'DUPLICATE_ALIAS',
   OUT_OF_SYNC = 'OUT_OF_SYNC',
   FILTER_VERIFICATION_FAILED = 'FILTER_VERIFICATION_FAILED',
+  ERR_API_CLIENT_NOT_FOUND = 'ERR_API_CLIENT_NOT_FOUND',
 }
 
 export enum ROW_COLORING_MODE {
