@@ -181,7 +181,8 @@
     "upgradeToUseAiTextField": "Upgrade to use AI Text fields",
     "upgradeToUseAiTextFieldSubtitle": "Upgrade to the {plan} plan to use AI Text fields to generate text based on your prompt.",
     "upgradeToUseAiButtonField": "Upgrade to use AI Button fields",
-    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically."
+    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "Upgrade to the {plan} plan to access copy view configuration from another view feature."
   },
   "general": {
     "script": "Script",
@@ -291,6 +292,7 @@
     "showMenu": "Visa meny",
     "hideMenu": "Dölj menyn",
     "addAll": "Lägg till alla",
+    "selectAll": "Select all",
     "removeAll": "Ta bort alla",
     "signUp": "REGISTRERA DIG",
     "signIn": "LOGGA IN",
@@ -443,7 +445,8 @@
     "overview": "Översikt",
     "baseType": "Basstyp",
     "beta": "Beta",
-    "selected": "selected"
+    "selected": "selected",
+    "notice": "Notice"
   },
   "objects": {
     "script": "Skript",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "Organisationsnivå Ägare",
       "orgLevelCreator": "Organisatorisk nivå Skapare",
       "orgLevelViewer": "Visare för organisationsnivå"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "SQL-vy",
     "rowHeight": "Rad Höjd",
@@ -648,6 +671,25 @@
     "deleteAllRecordDlg": {
       "subtitle": "Are you sure you want to delete all selected {rowCount} records present in this view?",
       "warning": "This action cannot be undone."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "Field visibility",
+      "fieldOrder": "Field order",
+      "columnWidth": "Column width",
+      "rowHeight": "Row height",
+      "filterCondition": "Filter condition",
+      "group": "Group",
+      "sort": "Sort",
+      "rowColoring": "Row coloring",
+      "copyAnotherViewConfig": "Copy another view's configuration",
+      "selectConfigurationToCopy": "Select configuration(s) to copy",
+      "selectViewToCopyFrom": "Select view to copy from",
+      "copyConfigurationFromAnotherView": "Copy configuration from another view",
+      "notSupportedByViewType": "Not supported by {view} view type",
+      "viewConfigurationCopied": "View configuration copied successfully",
+      "errorOccuredWhileCopyingViewConfiguration": "An error occurred while copying view configuration",
+      "copyFromAnotherView": "Copy from another view",
+      "copyFromAView": "Copy from a view"
     }
   },
   "datatype": {
@@ -703,6 +745,7 @@
     "isNotNull": "är inte noll"
   },
   "title": {
+    "externalIntegrations": "External Integrations",
     "mcpServer": "MCP Server",
     "accessRestricted": "Åtkomst begränsad",
     "editTablePermissions": "Redigera tabellbehörigheter",
@@ -926,7 +969,8 @@
     "confirmLeaveWorkspaceTitle": "Are you sure you want to leave this workspace?",
     "confirmLeaveWorkspaceSubtile": "If you leave this workspace, you will lose access to all the bases and data within this workspace. You’ll need an invitation to rejoin.",
     "confirmRemoveMemberFromWorkspaceTitle": "Are you sure you want to remove member from workspace?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
     "hideEditor": "Hide Editor",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "SKRIPT-ID: {scriptId}",
     "dashboardIdColon": "DASHBOARD-ID: {dashboardId}",
     "viewIdColon": "VY-ID: {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "Till adress",
     "subject": "Ämne",
     "body": "Brödtext",
@@ -1191,6 +1236,7 @@
     "clickToCopyScriptID": "Klicka för att kopiera skript-ID",
     "clickToCopyDashboardID": "Klicka för att kopiera dashboard-ID",
     "clickToCopyViewID": "Klicka för att kopiera vy-ID",
+    "clickToCopyExtensionID": "Click to copy Extension ID",
     "viewMode": "Visningsläge",
     "assignAsPersonalView": "Tilldela som personlig vy",
     "reAssignView": "Tilldela om vy",
@@ -1498,7 +1544,8 @@
     "emptyScript": "Tomt skript",
     "enterFullscreen": "Gå till helskärm",
     "exitFullscreen": "Avsluta helskärm",
-    "selectRole": "Select Role"
+    "selectRole": "Select Role",
+    "copyConfiguration": "Copy configuration"
   },
   "activity": {
     "clickToResolve": "Klicka för att lösa",
@@ -1889,7 +1936,15 @@
     "filterByLimitExceeded": "Filter by limit exceeded",
     "groupByLimitExceeded": "Group by limit exceeded",
     "youDoNotHavePermissionToPasteIntoThisField": "You do not have permission to paste into this field",
-    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated."
+    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated.",
+    "onlyOwnerOrCreatorCanReAssign": "Only owner or creator can re-assign",
+    "onlyViewOwnerCanAssignAsPersonalView": "Only view owner can assign as personal view",
+    "onlyViewOwnerCanCopyViewConfig": "Only view owner can copy view configuration",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "You need at least one existing view to copy configurations. Create a view first to enable this option.",
+    "extensionAccessRestrictionTooltip": "This extension is only available to users with \"{minAccessRole}\" or higher access. Your current base role is \"{currentRole}\".",
+    "youDoNotHaveSufficientPermissionToAddExtension": "You do not have sufficient permission to add extension",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "You do not have sufficient permission to configure this extension",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "You do not have sufficient permission to perform this action"
   },
   "placeholder": {
     "searchIcons": "Sök ikoner",
@@ -1979,6 +2034,7 @@
     "manageConnections": "Hantera anslutningar för dina integrationer.",
     "invalidConfiguration": "Ogiltig knappkonfiguration",
     "invalidColumnConfiguration": "Ogiltig fältkonfiguration",
+    "buttonTypeIsMissing": "Button type is missing",
     "invalidTheme": "Välj ett giltigt tema",
     "invalidColor": "Välj en giltig färg",
     "invalidType": "Knappens typ kan vara antingen 'webhook' eller 'url'",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "Lämna utan att avsluta?",
       "leaveWithoutFinishingConfirmation": "Dina ändringar sparas automatiskt, men du är fortfarande i redigeringsläge.",
       "matchedByButtonLabel": "Matchad av knappetikett",
-      "matchedByFieldDescription": "Matchad av fältbeskrivning"
+      "matchedByFieldDescription": "Matchad av fältbeskrivning",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "Misslyckades att radera MCP-token",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "Ogiltig sökfråga för synliga fält",
       "invalidSearchQueryForDisplayField": "Ogiltig sökfråga för visningsfält",
       "promptHasDeletedColumn": "Prompt has deleted column(s): {columns}",
-      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments"
+      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments",
+      "unableToLoadFeed": "Unable to load feed"
     },
     "toast": {
       "exportMetadata": "Projektmetadata exporterades framgångsrikt",

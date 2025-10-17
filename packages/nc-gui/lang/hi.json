@@ -181,7 +181,8 @@
     "upgradeToUseAiTextField": "Upgrade to use AI Text fields",
     "upgradeToUseAiTextFieldSubtitle": "Upgrade to the {plan} plan to use AI Text fields to generate text based on your prompt.",
     "upgradeToUseAiButtonField": "Upgrade to use AI Button fields",
-    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically."
+    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "Upgrade to the {plan} plan to access copy view configuration from another view feature."
   },
   "general": {
     "script": "स्क्रिप्ट",
@@ -291,6 +292,7 @@
     "showMenu": "मेनू दिखाओ",
     "hideMenu": "मेनू छिपाएं",
     "addAll": "सभी को जोड़ो",
+    "selectAll": "Select all",
     "removeAll": "सभी हटाएं",
     "signUp": "साइन अप करें",
     "signIn": "साइन इन करें",
@@ -443,7 +445,8 @@
     "overview": "सारांश",
     "baseType": "बेस प्रकार",
     "beta": "बीटा",
-    "selected": "selected"
+    "selected": "selected",
+    "notice": "Notice"
   },
   "objects": {
     "script": "स्क्रिप्ट",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "संगठन स्तर स्वामी",
       "orgLevelCreator": "संगठन स्तर उत्पन्नकर्ता",
       "orgLevelViewer": "संगठन स्तर दर्शक"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "SQL दृश्य",
     "rowHeight": "रिकॉर्ड ऊँचाई",
@@ -648,6 +671,25 @@
     "deleteAllRecordDlg": {
       "subtitle": "Are you sure you want to delete all selected {rowCount} records present in this view?",
       "warning": "This action cannot be undone."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "Field visibility",
+      "fieldOrder": "Field order",
+      "columnWidth": "Column width",
+      "rowHeight": "Row height",
+      "filterCondition": "Filter condition",
+      "group": "Group",
+      "sort": "Sort",
+      "rowColoring": "Row coloring",
+      "copyAnotherViewConfig": "Copy another view's configuration",
+      "selectConfigurationToCopy": "Select configuration(s) to copy",
+      "selectViewToCopyFrom": "Select view to copy from",
+      "copyConfigurationFromAnotherView": "Copy configuration from another view",
+      "notSupportedByViewType": "Not supported by {view} view type",
+      "viewConfigurationCopied": "View configuration copied successfully",
+      "errorOccuredWhileCopyingViewConfiguration": "An error occurred while copying view configuration",
+      "copyFromAnotherView": "Copy from another view",
+      "copyFromAView": "Copy from a view"
     }
   },
   "datatype": {
@@ -703,6 +745,7 @@
     "isNotNull": "निरर्थक नहीं है"
   },
   "title": {
+    "externalIntegrations": "External Integrations",
     "mcpServer": "MCP Server",
     "accessRestricted": "एक्सेस सीमित",
     "editTablePermissions": "टेबल अनुमतियाँ संपादित करें",
@@ -926,7 +969,8 @@
     "confirmLeaveWorkspaceTitle": "Are you sure you want to leave this workspace?",
     "confirmLeaveWorkspaceSubtile": "If you leave this workspace, you will lose access to all the bases and data within this workspace. You’ll need an invitation to rejoin.",
     "confirmRemoveMemberFromWorkspaceTitle": "Are you sure you want to remove member from workspace?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
     "hideEditor": "Hide Editor",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "SCRIPT ID: {scriptId}",
     "dashboardIdColon": "डैशबोर्ड आईडी: {dashboardId}",
     "viewIdColon": "देखें आईडी: {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "पता",
     "subject": "विषय",
     "body": "शरीर",
@@ -1191,6 +1236,7 @@
     "clickToCopyScriptID": "स्क्रिप्ट ID कॉपी करने के लिए क्लिक करें",
     "clickToCopyDashboardID": "डैशबोर्ड आईडी कॉपी करने के लिए क्लिक करें",
     "clickToCopyViewID": "व्यू आईडी कॉपी करने के लिए क्लिक करें",
+    "clickToCopyExtensionID": "Click to copy Extension ID",
     "viewMode": "दृश्य मोड",
     "assignAsPersonalView": "पर्सनल व्यू के रूप में असाइन करें",
     "reAssignView": "Re-assign view",
@@ -1498,7 +1544,8 @@
     "emptyScript": "खाली स्क्रिप्ट",
     "enterFullscreen": "Enter fullscreen",
     "exitFullscreen": "Exit fullscreen",
-    "selectRole": "Select Role"
+    "selectRole": "Select Role",
+    "copyConfiguration": "Copy configuration"
   },
   "activity": {
     "clickToResolve": "समाधान के लिए क्लिक करें",
@@ -1889,7 +1936,15 @@
     "filterByLimitExceeded": "Filter by limit exceeded",
     "groupByLimitExceeded": "Group by limit exceeded",
     "youDoNotHavePermissionToPasteIntoThisField": "You do not have permission to paste into this field",
-    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated."
+    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated.",
+    "onlyOwnerOrCreatorCanReAssign": "Only owner or creator can re-assign",
+    "onlyViewOwnerCanAssignAsPersonalView": "Only view owner can assign as personal view",
+    "onlyViewOwnerCanCopyViewConfig": "Only view owner can copy view configuration",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "You need at least one existing view to copy configurations. Create a view first to enable this option.",
+    "extensionAccessRestrictionTooltip": "This extension is only available to users with \"{minAccessRole}\" or higher access. Your current base role is \"{currentRole}\".",
+    "youDoNotHaveSufficientPermissionToAddExtension": "You do not have sufficient permission to add extension",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "You do not have sufficient permission to configure this extension",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "You do not have sufficient permission to perform this action"
   },
   "placeholder": {
     "searchIcons": "आइकन खोजें",
@@ -1979,6 +2034,7 @@
     "manageConnections": "अपने इंटीग्रेशनों के लिए कनेक्शन प्रबंधित करें।",
     "invalidConfiguration": "अमान्य बटन विन्यास",
     "invalidColumnConfiguration": "अमान्य फ़ील्ड विन्यास",
+    "buttonTypeIsMissing": "Button type is missing",
     "invalidTheme": "एक मान्य थीम चुनें",
     "invalidColor": "एक मान्य रंग चुनें",
     "invalidType": "बटन प्रकार 'वेबहुक' या 'url' हो सकता है",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "क्या आप बिना पूरा किए छोड़ना चाहते हैं?",
       "leaveWithoutFinishingConfirmation": "आपके परिवर्तन स्वत: सहेजे जाते हैं, लेकिन आप अभी भी संपादन मोड में हैं।",
       "matchedByButtonLabel": "बटन लेबल द्वारा मिलान किया गया",
-      "matchedByFieldDescription": "फ़ील्ड विवरण द्वारा मिलान किया गया"
+      "matchedByFieldDescription": "फ़ील्ड विवरण द्वारा मिलान किया गया",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "MCP टोकन हटाने में विफल",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "दृश्य फ़ील्ड्स के लिए अमान्य खोज क्वेरी",
       "invalidSearchQueryForDisplayField": "डिस्प्ले फ़ील्ड के लिए अमान्य खोज क्वेरी",
       "promptHasDeletedColumn": "Prompt has deleted column(s): {columns}",
-      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments"
+      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments",
+      "unableToLoadFeed": "Unable to load feed"
     },
     "toast": {
       "exportMetadata": "आधार मेटाडेटा सफलतापूर्वक निर्यात किया गया",

@@ -181,7 +181,8 @@
     "upgradeToUseAiTextField": "Upgrade to use AI Text fields",
     "upgradeToUseAiTextFieldSubtitle": "Upgrade to the {plan} plan to use AI Text fields to generate text based on your prompt.",
     "upgradeToUseAiButtonField": "Upgrade to use AI Button fields",
-    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically."
+    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "Upgrade to the {plan} plan to access copy view configuration from another view feature."
   },
   "general": {
     "script": "Skripts",
@@ -291,6 +292,7 @@
     "showMenu": "Parādīt izvēlni",
     "hideMenu": "Paslēpt izvēlni",
     "addAll": "Pievienot visu",
+    "selectAll": "Select all",
     "removeAll": "Paslēpt visu",
     "signUp": "PIEREĢISTRĒTIES",
     "signIn": "PIESLĒGTIES",
@@ -443,7 +445,8 @@
     "overview": "Pārskats",
     "baseType": "Bāzes tips",
     "beta": "Beta",
-    "selected": "selected"
+    "selected": "selected",
+    "notice": "Notice"
   },
   "objects": {
     "script": "Skripts",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "Organizācijas līmeņa Īpašnieks",
       "orgLevelCreator": "Organizācijas līmeņa radītājs",
       "orgLevelViewer": "Organizācijas līmeņa skatītājs"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "SQL skats",
     "rowHeight": "Ieraksta augstums",
@@ -648,6 +671,25 @@
     "deleteAllRecordDlg": {
       "subtitle": "Are you sure you want to delete all selected {rowCount} records present in this view?",
       "warning": "This action cannot be undone."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "Field visibility",
+      "fieldOrder": "Field order",
+      "columnWidth": "Column width",
+      "rowHeight": "Row height",
+      "filterCondition": "Filter condition",
+      "group": "Group",
+      "sort": "Sort",
+      "rowColoring": "Row coloring",
+      "copyAnotherViewConfig": "Copy another view's configuration",
+      "selectConfigurationToCopy": "Select configuration(s) to copy",
+      "selectViewToCopyFrom": "Select view to copy from",
+      "copyConfigurationFromAnotherView": "Copy configuration from another view",
+      "notSupportedByViewType": "Not supported by {view} view type",
+      "viewConfigurationCopied": "View configuration copied successfully",
+      "errorOccuredWhileCopyingViewConfiguration": "An error occurred while copying view configuration",
+      "copyFromAnotherView": "Copy from another view",
+      "copyFromAView": "Copy from a view"
     }
   },
   "datatype": {
@@ -703,6 +745,7 @@
     "isNotNull": "nav null"
   },
   "title": {
+    "externalIntegrations": "External Integrations",
     "mcpServer": "MCP Server",
     "accessRestricted": "Piekļuve ierobežota",
     "editTablePermissions": "Rediģēt tabulas atļaujas",
@@ -926,7 +969,8 @@
     "confirmLeaveWorkspaceTitle": "Are you sure you want to leave this workspace?",
     "confirmLeaveWorkspaceSubtile": "If you leave this workspace, you will lose access to all the bases and data within this workspace. You’ll need an invitation to rejoin.",
     "confirmRemoveMemberFromWorkspaceTitle": "Are you sure you want to remove member from workspace?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
     "hideEditor": "Hide Editor",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "SKRIPTA ID: {scriptId}",
     "dashboardIdColon": "PANEĻA ID: {dashboardId}",
     "viewIdColon": "SKATA ID: {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "Uz Adresi",
     "subject": "Temats",
     "body": "Saturs",
@@ -1191,6 +1236,7 @@
     "clickToCopyScriptID": "Noklikšķiniet, lai kopētu skripta ID",
     "clickToCopyDashboardID": "Klikšķiniet, lai nokopētu paneļa ID",
     "clickToCopyViewID": "Noklikšķiniet, lai kopētu Skata ID",
+    "clickToCopyExtensionID": "Click to copy Extension ID",
     "viewMode": "Skata režīms",
     "assignAsPersonalView": "Iestatīt kā personīgo skatu",
     "reAssignView": "Pārdalīt skatu",
@@ -1498,7 +1544,8 @@
     "emptyScript": "Tukšs skripts",
     "enterFullscreen": "Enter fullscreen",
     "exitFullscreen": "Exit fullscreen",
-    "selectRole": "Select Role"
+    "selectRole": "Select Role",
+    "copyConfiguration": "Copy configuration"
   },
   "activity": {
     "clickToResolve": "Noklikšķiniet, lai atrisinātu",
@@ -1889,7 +1936,15 @@
     "filterByLimitExceeded": "Filter by limit exceeded",
     "groupByLimitExceeded": "Group by limit exceeded",
     "youDoNotHavePermissionToPasteIntoThisField": "You do not have permission to paste into this field",
-    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated."
+    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated.",
+    "onlyOwnerOrCreatorCanReAssign": "Only owner or creator can re-assign",
+    "onlyViewOwnerCanAssignAsPersonalView": "Only view owner can assign as personal view",
+    "onlyViewOwnerCanCopyViewConfig": "Only view owner can copy view configuration",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "You need at least one existing view to copy configurations. Create a view first to enable this option.",
+    "extensionAccessRestrictionTooltip": "This extension is only available to users with \"{minAccessRole}\" or higher access. Your current base role is \"{currentRole}\".",
+    "youDoNotHaveSufficientPermissionToAddExtension": "You do not have sufficient permission to add extension",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "You do not have sufficient permission to configure this extension",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "You do not have sufficient permission to perform this action"
   },
   "placeholder": {
     "searchIcons": "Meklēt ikonas",
@@ -1979,6 +2034,7 @@
     "manageConnections": "Pārvaldīt integrāciju savienojumus.",
     "invalidConfiguration": "Nederīga pogas konfigurācija",
     "invalidColumnConfiguration": "Nederīga lauka konfigurācija",
+    "buttonTypeIsMissing": "Button type is missing",
     "invalidTheme": "Izvēlieties derīgu motīvu",
     "invalidColor": "Izvēlieties derīgu krāsu",
     "invalidType": "Pogas tips var būt vai nu 'webhook', vai 'url'",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "Pamest bez pabeigšanas?",
       "leaveWithoutFinishingConfirmation": "Jūsu izmaiņas tiek automātiski saglabātas, bet jūs joprojām atrodaties rediģēšanas režīmā.",
       "matchedByButtonLabel": "Saskaņots pēc pogas nosaukuma",
-      "matchedByFieldDescription": "Saskaņots pēc lauka apraksta"
+      "matchedByFieldDescription": "Saskaņots pēc lauka apraksta",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "Neizdevās dzēst MCP žetonu",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "Nederīga meklēšanas vaicājuma sintakse redzamajiem laukiem",
       "invalidSearchQueryForDisplayField": "Nederīga meklēšanas vaicājuma sintakse attēlotajam laukam",
       "promptHasDeletedColumn": "Prompt has deleted column(s): {columns}",
-      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments"
+      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments",
+      "unableToLoadFeed": "Unable to load feed"
     },
     "toast": {
       "exportMetadata": "Projekta metadati eksportēti veiksmīgi",

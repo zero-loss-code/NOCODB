@@ -181,7 +181,8 @@
     "upgradeToUseAiTextField": "Upgrade to use AI Text fields",
     "upgradeToUseAiTextFieldSubtitle": "Upgrade to the {plan} plan to use AI Text fields to generate text based on your prompt.",
     "upgradeToUseAiButtonField": "Upgrade to use AI Button fields",
-    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically."
+    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "Upgrade to the {plan} plan to access copy view configuration from another view feature."
   },
   "general": {
     "script": "Script",
@@ -291,6 +292,7 @@
     "showMenu": "Mostra il menu",
     "hideMenu": "Nascondi il menu",
     "addAll": "Aggiungi tutto",
+    "selectAll": "Select all",
     "removeAll": "Rimuovi tutto",
     "signUp": "REGISTRATI",
     "signIn": "ACCEDI",
@@ -443,7 +445,8 @@
     "overview": "Panoramica",
     "baseType": "Tipo di base",
     "beta": "Beta",
-    "selected": "selected"
+    "selected": "selected",
+    "notice": "Notice"
   },
   "objects": {
     "script": "Script",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "Livello organizzativo proprietario",
       "orgLevelCreator": "Creatore a livello di organizzazione",
       "orgLevelViewer": "Visualizzatore a livello di organizzazione"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "Vista SQL",
     "rowHeight": "Altezza riga",
@@ -648,6 +671,25 @@
     "deleteAllRecordDlg": {
       "subtitle": "Are you sure you want to delete all selected {rowCount} records present in this view?",
       "warning": "This action cannot be undone."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "Field visibility",
+      "fieldOrder": "Field order",
+      "columnWidth": "Column width",
+      "rowHeight": "Row height",
+      "filterCondition": "Filter condition",
+      "group": "Group",
+      "sort": "Sort",
+      "rowColoring": "Row coloring",
+      "copyAnotherViewConfig": "Copy another view's configuration",
+      "selectConfigurationToCopy": "Select configuration(s) to copy",
+      "selectViewToCopyFrom": "Select view to copy from",
+      "copyConfigurationFromAnotherView": "Copy configuration from another view",
+      "notSupportedByViewType": "Not supported by {view} view type",
+      "viewConfigurationCopied": "View configuration copied successfully",
+      "errorOccuredWhileCopyingViewConfiguration": "An error occurred while copying view configuration",
+      "copyFromAnotherView": "Copy from another view",
+      "copyFromAView": "Copy from a view"
     }
   },
   "datatype": {
@@ -703,6 +745,7 @@
     "isNotNull": "non è nullo"
   },
   "title": {
+    "externalIntegrations": "External Integrations",
     "mcpServer": "MCP Server",
     "accessRestricted": "Accesso ristretto",
     "editTablePermissions": "Modifica permessi tabella",
@@ -926,7 +969,8 @@
     "confirmLeaveWorkspaceTitle": "Are you sure you want to leave this workspace?",
     "confirmLeaveWorkspaceSubtile": "If you leave this workspace, you will lose access to all the bases and data within this workspace. You’ll need an invitation to rejoin.",
     "confirmRemoveMemberFromWorkspaceTitle": "Are you sure you want to remove member from workspace?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
     "hideEditor": "Hide Editor",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "ID SCRIPT: {scriptId}",
     "dashboardIdColon": "ID DASHBOARD: {dashboardId}",
     "viewIdColon": "ID VISTA: {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "Indirizzo",
     "subject": "Oggetto",
     "body": "Corpo",
@@ -1191,6 +1236,7 @@
     "clickToCopyScriptID": "Clicca per copiare l'ID dello script",
     "clickToCopyDashboardID": "Clicca per copiare l'ID Dashboard",
     "clickToCopyViewID": "Clicca per copiare l'ID della vista",
+    "clickToCopyExtensionID": "Click to copy Extension ID",
     "viewMode": "Modalità Visualizzazione",
     "assignAsPersonalView": "Assegna come visualizzazione personale",
     "reAssignView": "Riassegna vista",
@@ -1498,7 +1544,8 @@
     "emptyScript": "Script vuoto",
     "enterFullscreen": "Enter fullscreen",
     "exitFullscreen": "Exit fullscreen",
-    "selectRole": "Select Role"
+    "selectRole": "Select Role",
+    "copyConfiguration": "Copy configuration"
   },
   "activity": {
     "clickToResolve": "Fai clic per risolvere",
@@ -1889,7 +1936,15 @@
     "filterByLimitExceeded": "Filter by limit exceeded",
     "groupByLimitExceeded": "Group by limit exceeded",
     "youDoNotHavePermissionToPasteIntoThisField": "You do not have permission to paste into this field",
-    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated."
+    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated.",
+    "onlyOwnerOrCreatorCanReAssign": "Only owner or creator can re-assign",
+    "onlyViewOwnerCanAssignAsPersonalView": "Only view owner can assign as personal view",
+    "onlyViewOwnerCanCopyViewConfig": "Only view owner can copy view configuration",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "You need at least one existing view to copy configurations. Create a view first to enable this option.",
+    "extensionAccessRestrictionTooltip": "This extension is only available to users with \"{minAccessRole}\" or higher access. Your current base role is \"{currentRole}\".",
+    "youDoNotHaveSufficientPermissionToAddExtension": "You do not have sufficient permission to add extension",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "You do not have sufficient permission to configure this extension",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "You do not have sufficient permission to perform this action"
   },
   "placeholder": {
     "searchIcons": "Icona di ricerca",
@@ -1979,6 +2034,7 @@
     "manageConnections": "Gestisci le connessioni per le tue integrazioni.",
     "invalidConfiguration": "Configurazione pulsante non valida",
     "invalidColumnConfiguration": "Configurazione del campo non valida",
+    "buttonTypeIsMissing": "Button type is missing",
     "invalidTheme": "Selezioni un tema valido",
     "invalidColor": "Seleziona un colore valido",
     "invalidType": "Il tipo di pulsante può essere 'webhook' o 'url'",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "Abbandonare senza terminare?",
       "leaveWithoutFinishingConfirmation": "Le tue modifiche sono salvate automaticamente, ma sei ancora in modalità modifica.",
       "matchedByButtonLabel": "Corrispondenza trovata tramite etichetta bottone",
-      "matchedByFieldDescription": "Corrispondenza trovata tramite descrizione campo"
+      "matchedByFieldDescription": "Corrispondenza trovata tramite descrizione campo",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "Impossibile eliminare il token MCP",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "Query di ricerca non valida per i campi visibili",
       "invalidSearchQueryForDisplayField": "Query di ricerca non valida per il campo di visualizzazione",
       "promptHasDeletedColumn": "Prompt has deleted column(s): {columns}",
-      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments"
+      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments",
+      "unableToLoadFeed": "Unable to load feed"
     },
     "toast": {
       "exportMetadata": "Metadati del progetto esportati con successo",

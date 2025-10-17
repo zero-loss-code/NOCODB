@@ -181,7 +181,8 @@
     "upgradeToUseAiTextField": "Обновите тариф, чтобы использовать текстовые поля ИИ.",
     "upgradeToUseAiTextFieldSubtitle": "Обновите тариф до {plan}, чтобы использовать AI-текстовые поля для генерации текста по вашему запросу.",
     "upgradeToUseAiButtonField": "Обновите тариф, чтобы использовать кнопочные поля ИИ",
-    "upgradeToUseAiButtonFieldSubtitle": "Обновите тариф до {plan}, чтобы ИИ мог использовать данные записей с NocoAI для автоматического заполненных полей."
+    "upgradeToUseAiButtonFieldSubtitle": "Обновите тариф до {plan}, чтобы ИИ мог использовать данные записей с NocoAI для автоматического заполненных полей.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "Обновите тариф на {plan}, чтобы получить доступ к функции копирования конфигурации представления из другого представления."
   },
   "general": {
     "script": "Скрипт",
@@ -291,6 +292,7 @@
     "showMenu": "Открыть меню",
     "hideMenu": "Скрыть меню",
     "addAll": "Добавить все",
+    "selectAll": "Выбрать все",
     "removeAll": "Удалить все",
     "signUp": "РЕГИСТРАЦИЯ",
     "signIn": "ВОЙТИ",
@@ -443,7 +445,8 @@
     "overview": "Обзор",
     "baseType": "Тип базы",
     "beta": "Бета",
-    "selected": "выбрано"
+    "selected": "выбрано",
+    "notice": "Notice"
   },
   "objects": {
     "script": "Скрипт",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "Владелец уровня организации",
       "orgLevelCreator": "Создатель уровня организации",
       "orgLevelViewer": "Читатель уровня организации"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "Представление SQL",
     "rowHeight": "Высота записи",
@@ -646,8 +669,27 @@
       "formViewFieldEditPermissionRestrictionTooltip": "Это поле скрыто в форме, потому что у всех отсутствует право на его редактирование."
     },
     "deleteAllRecordDlg": {
-      "subtitle": "Are you sure you want to delete all selected {rowCount} records present in this view?",
-      "warning": "This action cannot be undone."
+      "subtitle": "Вы уверены, что хотите удалить все выбранные {rowCount} записи, отображаемые в этом представлении?",
+      "warning": "Это действие нельзя отменить."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "Видимость поля",
+      "fieldOrder": "Порядок полей",
+      "columnWidth": "Ширина столбца",
+      "rowHeight": "Высота строки",
+      "filterCondition": "Условие фильтрации",
+      "group": "Группа",
+      "sort": "Сортировка",
+      "rowColoring": "Окрашивание строки",
+      "copyAnotherViewConfig": "Скопировать конфигурацию другого вида",
+      "selectConfigurationToCopy": "Выбрать конфигурацию(и) для копирования",
+      "selectViewToCopyFrom": "Выбрать вид для копирования",
+      "copyConfigurationFromAnotherView": "Скопировать конфигурацию из другого вида",
+      "notSupportedByViewType": "Не поддерживается типом вида {view}",
+      "viewConfigurationCopied": "Конфигурация представления успешно скопирована",
+      "errorOccuredWhileCopyingViewConfiguration": "Произошла ошибка при копировании конфигурации представления",
+      "copyFromAnotherView": "Скопировать из другого представления",
+      "copyFromAView": "Скопировать из представления"
     }
   },
   "datatype": {
@@ -703,7 +745,8 @@
     "isNotNull": "не является Null"
   },
   "title": {
-    "mcpServer": "MCP Server",
+    "externalIntegrations": "Внешние интеграции",
+    "mcpServer": "MCP-сервер",
     "accessRestricted": "Доступ ограничен",
     "editTablePermissions": "Редактировать разрешения для таблицы",
     "editFieldPermissions": "Редактировать разрешения для поля",
@@ -926,11 +969,12 @@
     "confirmLeaveWorkspaceTitle": "Вы уверены, что хотите покинуть это рабочее пространство?",
     "confirmLeaveWorkspaceSubtile": "If you leave this workspace, you will lose access to all the bases and data within this workspace. You’ll need an invitation to rejoin.",
     "confirmRemoveMemberFromWorkspaceTitle": "Are you sure you want to remove member from workspace?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
-    "hideEditor": "Hide Editor",
-    "showEditor": "Show Editor",
+    "hideEditor": "Скрыть редактор",
+    "showEditor": "Показать редактор",
     "configurationError": "Configuration Error",
     "keepEditing": "Продолжить редактирование",
     "leave": "Покинуть",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "ID СКРИПТА: {scriptId}",
     "dashboardIdColon": "ID панели управления: {dashboardId}",
     "viewIdColon": "ID ПРЕДСТАВЛЕНИЯ: {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "Адрес получателя",
     "subject": "Тема",
     "body": "Текст письма",
@@ -1187,10 +1232,11 @@
     "forRole": "для роли",
     "clickToCopy": "Нажмите, чтобы скопировать",
     "clickToCopyTableID": "Нажмите, чтобы скопировать ID таблицы",
-    "clickToCopyBaseID": "Click to copy Base ID",
+    "clickToCopyBaseID": "Нажмите, чтобы скопировать Base ID",
     "clickToCopyScriptID": "Нажмите, чтобы скопировать ID скрипта",
     "clickToCopyDashboardID": "Нажмите, чтобы скопировать ID панели управления",
     "clickToCopyViewID": "Нажмите, чтобы скопировать ID представления",
+    "clickToCopyExtensionID": "Нажмите, чтобы скопировать Extension ID",
     "viewMode": "Режим представления",
     "assignAsPersonalView": "Назначить как персональное представление",
     "reAssignView": "Переназначить представление",
@@ -1498,7 +1544,8 @@
     "emptyScript": "Пустой скрипт",
     "enterFullscreen": "Перейти в полноэкранный режим",
     "exitFullscreen": "Выйти из полноэкранного режима",
-    "selectRole": "Выберите роль"
+    "selectRole": "Выберите роль",
+    "copyConfiguration": "Скопировать конфигурацию"
   },
   "activity": {
     "clickToResolve": "Нажмите, чтобы разрешить",
@@ -1514,7 +1561,7 @@
     "runActions": "Запустить действия",
     "createScript": "Создать скрипт",
     "deleteAllRecords": "Удалить все записи",
-    "deleteAllSelectedRecords": "Delete all selected records",
+    "deleteAllSelectedRecords": "Удалить все выбранные записи",
     "assignView": "Назначить представление",
     "webhookDetails": "Детали вебхука",
     "webhookLogs": "Вебхук: Логи",
@@ -1857,7 +1904,7 @@
     "shiftSpace": "Shift + Пробел",
     "expandShiftSpace": "Развернуть 'Shift + Пробел'",
     "selectAllMappedFields": "Выбрать все сопоставленные поля",
-    "copyErrorMessage": "Copy error message",
+    "copyErrorMessage": "Скопировать сообщение об ошибке",
     "copyErrorCode": "Скопировать код ошибки",
     "paidUserBadgeTooltip": "У пользователя есть роль редактора или выше хотя бы в одной базе.",
     "approachingLimit": "Предел почти достигнут",
@@ -1888,8 +1935,16 @@
     "thisFieldTypeDoesNotSupportGrouping": "This field type doesn't support grouping",
     "filterByLimitExceeded": "Filter by limit exceeded",
     "groupByLimitExceeded": "Group by limit exceeded",
-    "youDoNotHavePermissionToPasteIntoThisField": "You do not have permission to paste into this field",
-    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated."
+    "youDoNotHavePermissionToPasteIntoThisField": "Недостаточно прав для вставки в это поле",
+    "pasteOperationLimitedToMaxRows": "Операция вставки ограничена {max} строками. Дополнительные строки были урезаны.",
+    "onlyOwnerOrCreatorCanReAssign": "Только владелец или создатель может переназначать",
+    "onlyViewOwnerCanAssignAsPersonalView": "Только владелец представления может назначить как личное представление",
+    "onlyViewOwnerCanCopyViewConfig": "Только владелец представления может копировать конфигурацию представления",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "Вам нужно иметь хотя бы один существующий вид, чтобы скопировать настройки. Сначала создайте вид, чтобы включить эту опцию.",
+    "extensionAccessRestrictionTooltip": "Это расширение доступно только пользователям с уровнем доступа «{minAccessRole}» или выше. Ваш текущий базовый уровень — «{currentRole}».",
+    "youDoNotHaveSufficientPermissionToAddExtension": "У вас недостаточно прав для добавления расширения",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "У вас недостаточно прав для настройки этого расширения",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "У вас недостаточно прав для выполнения этого действия"
   },
   "placeholder": {
     "searchIcons": "Поиск значков",
@@ -1979,6 +2034,7 @@
     "manageConnections": "Управляйте подключениями для ваших интеграций.",
     "invalidConfiguration": "Некорректная конфигурация кнопки",
     "invalidColumnConfiguration": "Некорректная конфигурация поля",
+    "buttonTypeIsMissing": "Тип кнопки не указан",
     "invalidTheme": "Выберите допустимую тему",
     "invalidColor": "Выберите допустимый цвет",
     "invalidType": "Тип кнопки может быть 'webhook' или 'url'",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "Покинуть без завершения?",
       "leaveWithoutFinishingConfirmation": "Ваши изменения сохраняются автоматически, но вы все еще в режиме редактирования.",
       "matchedByButtonLabel": "Совпадение по метке кнопки",
-      "matchedByFieldDescription": "Совпадение по описанию поля"
+      "matchedByFieldDescription": "Совпадение по описанию поля",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "Не удалось удалить токен MCP",
@@ -2355,7 +2412,7 @@
       "domainNameRequired": "Требуется имя домена",
       "nameMaxLength256": "Имя должно содержать не более 256 символов",
       "viewNameUnique": "Имя представления должно быть уникальным",
-      "viewNameDuplicate": "View name already exists",
+      "viewNameDuplicate": "Имя представления уже существует",
       "searchProject": "По вашему запросу \"{search}\" ничего не найдено",
       "invalidChar": "Недопустимый символ в пути к папке.",
       "invalidDbCredentials": "Неверные учетные данные базы данных.",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "Некорректный поисковый запрос для видимых полей",
       "invalidSearchQueryForDisplayField": "Некорректный поисковый запрос для отображаемого поля",
       "promptHasDeletedColumn": "Prompt has deleted column(s): {columns}",
-      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments"
+      "errorOccuredWhileDroppingAttachments": "Произошла ошибка при удалении вложений",
+      "unableToLoadFeed": "Не удалось загрузить ленту"
     },
     "toast": {
       "exportMetadata": "Метаданные проекта успешно экспортированы",

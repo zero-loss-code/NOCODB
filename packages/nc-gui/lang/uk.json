@@ -181,7 +181,8 @@
     "upgradeToUseAiTextField": "Оновіться, щоб використовувати ШІ текстові поля",
     "upgradeToUseAiTextFieldSubtitle": "Оновіться до {plan} плану аби використовувати ШІ текстові поля для генерації текст на основі вашого запиту.",
     "upgradeToUseAiButtonField": "Upgrade to use AI Button fields",
-    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically."
+    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "Upgrade to the {plan} plan to access copy view configuration from another view feature."
   },
   "general": {
     "script": "Скрипт",
@@ -291,6 +292,7 @@
     "showMenu": "Показати меню",
     "hideMenu": "Сховати меню",
     "addAll": "Додати все",
+    "selectAll": "Select all",
     "removeAll": "Видалити все",
     "signUp": "Зареєструватися",
     "signIn": "Увійти",
@@ -443,7 +445,8 @@
     "overview": "Огляд",
     "baseType": "Тип бази",
     "beta": "Beta",
-    "selected": "selected"
+    "selected": "selected",
+    "notice": "Notice"
   },
   "objects": {
     "script": "Скрипт",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "Власник на рівні організації",
       "orgLevelCreator": "Творець рівня організації",
       "orgLevelViewer": "Глядач рівня організації"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "SQL вигляд",
     "rowHeight": "Висота запису",
@@ -648,6 +671,25 @@
     "deleteAllRecordDlg": {
       "subtitle": "Are you sure you want to delete all selected {rowCount} records present in this view?",
       "warning": "This action cannot be undone."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "Field visibility",
+      "fieldOrder": "Field order",
+      "columnWidth": "Column width",
+      "rowHeight": "Row height",
+      "filterCondition": "Filter condition",
+      "group": "Group",
+      "sort": "Sort",
+      "rowColoring": "Row coloring",
+      "copyAnotherViewConfig": "Copy another view's configuration",
+      "selectConfigurationToCopy": "Select configuration(s) to copy",
+      "selectViewToCopyFrom": "Select view to copy from",
+      "copyConfigurationFromAnotherView": "Copy configuration from another view",
+      "notSupportedByViewType": "Not supported by {view} view type",
+      "viewConfigurationCopied": "View configuration copied successfully",
+      "errorOccuredWhileCopyingViewConfiguration": "An error occurred while copying view configuration",
+      "copyFromAnotherView": "Copy from another view",
+      "copyFromAView": "Copy from a view"
     }
   },
   "datatype": {
@@ -703,6 +745,7 @@
     "isNotNull": "не рівне null"
   },
   "title": {
+    "externalIntegrations": "External Integrations",
     "mcpServer": "MCP Server",
     "accessRestricted": "Доступ обмежено",
     "editTablePermissions": "Редагувати дозволи таблиці",
@@ -926,7 +969,8 @@
     "confirmLeaveWorkspaceTitle": "Ви впевнені, що хочете покинути цей робочий простір?",
     "confirmLeaveWorkspaceSubtile": "Якщо ви покинете цей робочий простір, ви втратите доступ до всіх баз і даних у цьому просторі. Щоб повернутися, вам знадобиться запрошення.",
     "confirmRemoveMemberFromWorkspaceTitle": "Ви впевнені, що хочете видалити користувача з робочого простору?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "Якщо ви видалите, вони втратять доступ до всіх баз та даних у цьому робочому просторі. Для повторного приєднання їм знадобиться запрошення."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "Якщо ви видалите, вони втратять доступ до всіх баз та даних у цьому робочому просторі. Для повторного приєднання їм знадобиться запрошення.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
     "hideEditor": "Hide Editor",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "ID СКРИПТУ: {scriptId}",
     "dashboardIdColon": "ID ПАНЕЛІ: {dashboardId}",
     "viewIdColon": "Ідентифікатор перегляду: {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "До адреси",
     "subject": "Тема",
     "body": "Тіло",
@@ -1191,6 +1236,7 @@
     "clickToCopyScriptID": "Натисніть, щоб скопіювати ID скрипту",
     "clickToCopyDashboardID": "Натисніть, щоб скопіювати ID панелі",
     "clickToCopyViewID": "Натисніть, щоб скопіювати ідентифікатор перегляду",
+    "clickToCopyExtensionID": "Click to copy Extension ID",
     "viewMode": "Режим перегляду",
     "assignAsPersonalView": "Позначити як особистий перегляд",
     "reAssignView": "Перепризначити вигляд",
@@ -1498,7 +1544,8 @@
     "emptyScript": "Порожній скрипт",
     "enterFullscreen": "Повноекранний режим",
     "exitFullscreen": "Вийти з повноекранного режиму",
-    "selectRole": "Select Role"
+    "selectRole": "Select Role",
+    "copyConfiguration": "Copy configuration"
   },
   "activity": {
     "clickToResolve": "Натисніть для вирішення",
@@ -1889,7 +1936,15 @@
     "filterByLimitExceeded": "Filter by limit exceeded",
     "groupByLimitExceeded": "Group by limit exceeded",
     "youDoNotHavePermissionToPasteIntoThisField": "You do not have permission to paste into this field",
-    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated."
+    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated.",
+    "onlyOwnerOrCreatorCanReAssign": "Only owner or creator can re-assign",
+    "onlyViewOwnerCanAssignAsPersonalView": "Only view owner can assign as personal view",
+    "onlyViewOwnerCanCopyViewConfig": "Only view owner can copy view configuration",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "You need at least one existing view to copy configurations. Create a view first to enable this option.",
+    "extensionAccessRestrictionTooltip": "This extension is only available to users with \"{minAccessRole}\" or higher access. Your current base role is \"{currentRole}\".",
+    "youDoNotHaveSufficientPermissionToAddExtension": "You do not have sufficient permission to add extension",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "You do not have sufficient permission to configure this extension",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "You do not have sufficient permission to perform this action"
   },
   "placeholder": {
     "searchIcons": "Пошук іконок",
@@ -1979,6 +2034,7 @@
     "manageConnections": "Керуйте підключеннями ваших інтеграцій.",
     "invalidConfiguration": "Неправильна конфігурація кнопки",
     "invalidColumnConfiguration": "Неправильна конфігурація поля",
+    "buttonTypeIsMissing": "Button type is missing",
     "invalidTheme": "Виберіть дійсну тему",
     "invalidColor": "Виберіть допустимий колір",
     "invalidType": "Тип кнопки може бути 'вебхук' або 'url'",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "Залишити, не завершивши?",
       "leaveWithoutFinishingConfirmation": "Ваші зміни зберігаються автоматично, але ви все ще перебуваєте у режимі редагування.",
       "matchedByButtonLabel": "Збіг по ярлику кнопки",
-      "matchedByFieldDescription": "Збіг по опису поля"
+      "matchedByFieldDescription": "Збіг по опису поля",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "Не вдалося видалити токен MCP",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "Некоректний пошуковий запит для видимих полів",
       "invalidSearchQueryForDisplayField": "Некоректний пошуковий запит для поля відображення",
       "promptHasDeletedColumn": "Prompt has deleted column(s): {columns}",
-      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments"
+      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments",
+      "unableToLoadFeed": "Unable to load feed"
     },
     "toast": {
       "exportMetadata": "Метадані проєкту експортовано",

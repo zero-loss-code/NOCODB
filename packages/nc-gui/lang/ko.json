@@ -144,7 +144,7 @@
     "formOwnerNotified": "입력폼 작성자에게 알림",
     "formOwnerNotifiedSubtitle": "귀하의 제출 요청에 대해 입력폼 생성자에게 알렸습니다.",
     "WorkspaceOwnerNotified": "작업공간 소유자 알림",
-    "WorkspaceOwnerNotifiedSubtitle": "업그레이드 요청이 작업 영역 소유자와 공유되었습니다.",
+    "WorkspaceOwnerNotifiedSubtitle": "업그레이드 요청이 작업 공간 소유자와 공유되었습니다.",
     "failedToSendUpgradeRequest": "업그레이드 요청을 보내지 못했습니다",
     "upgradeToSeeMoreRecord": "업그레이드하여 전체 데이터 액세스 잠금 해제",
     "upgradeToSeeMoreRecordInline": "외부 데이터 소스의 모든 항목을 보려면 업그레이드하세요",
@@ -165,23 +165,24 @@
     "upgradeToUseCalendarRange": "달력 범위 내 항목을 시각화하려면 업그레이드하세요",
     "upgradeToUseCalendarRangeSubtitle": "{plan} 요금제로 업그레이드하면 달력 범위 내에서 항목을 시각화할 수 있습니다.",
     "upgradeToUseCurrentUserFilterSubtitle": "현재 사용자에 따른 데이터를 보여주는 필터를 사용하려면 {plan} 요금제로 업그레이드하세요.",
-    "upgradeToUseRowColoring": "행 색상 지정을 사용하도록 업그레이드",
+    "upgradeToUseRowColoring": "행 색칠을 사용하려면 업그레이드하세요",
     "upgradeToUseRowColoringSubtitle": "필드 값이나 조건에 따라 행에 색상을 지정하여 데이터를 더 쉽게 스캔하고 우선순위를 지정할 수 있는 {plan} 요금제로 업그레이드하세요.",
-    "upgradeToUseTableAndFieldPermissions": "테이블 및 필드 권한을 사용하도록 업그레이드",
+    "upgradeToUseTableAndFieldPermissions": "테이블 및 필드 권한을 사용하려면 업그레이드하세요",
     "upgradeToUseTableAndFieldPermissionsSubtitle": "{plan} 요금제로 업그레이드하면 테이블 및 필드 권한을 사용할 수 있어 데이터를 더 쉽게 관리할 수 있습니다.",
-    "upgradeToUseScripts": "스크립트를 사용하도록 업그레이드",
-    "upgradeToUseDashboards": "대시보드를 사용하도록 업그레이드",
+    "upgradeToUseScripts": "스크립트를 사용하려면 업그레이드하세요",
+    "upgradeToUseDashboards": "대시보드를 사용하려면 업그레이드하세요",
     "upgradeToUseScriptsSubtitle": "스크립트를 사용하여 워크플로를 자동화하거나 논리를 사용자 지정하려면 {plan} 요금제로 업그레이드하세요.",
     "upgradeToUseDashboardsSubtitle": "대시보드를 사용하여 데이터를 시각화하려면 {plan} 플랜으로 업그레이드하세요.",
-    "upgradeToUsePrivateBases": "업그레이드하여 개인 프로젝트 잠금 해제",
+    "upgradeToUsePrivateBases": "업그레이드하여 개인 베이스 잠금 해제",
     "upgradeToUsePrivateBasesSubtitle": "{plan} 플랜에서 개인 베이스를 이용할 수 있습니다. 지금 업그레이드하여 사용을 시작하세요.",
     "upgradeLicenseToUsePrivateBases": "개인 베이스를 잠금 해제하려면 라이센스를 업그레이드하세요",
-    "upgradeLicenseToUsePrivateBasesSubtitle": "비공개 베이스는 엔터프라이즈 스타터 라이선스에서 사용할 수 없습니다. 라이센스 키를 업그레이드하여 사용을 시작하십시오.",
+    "upgradeLicenseToUsePrivateBasesSubtitle": "엔터프라이즈 스타터 라이선스에서는 개인 베이스를 사용할 수 없습니다. 라이선스 키를 업그레이드하여 사용하세요.",
     "upgradeToAddMoreAttachmentsInCellSubtitle": "이 셀에는 최대 {limit} {filePlural}까지만 업로드할 수 있습니다. 더 많은 파일을 추가하려면 {plan} 요금제로 업그레이드하세요.",
     "upgradeToUseAiTextField": "AI 텍스트 필드를 사용하려면 업그레이드하세요",
     "upgradeToUseAiTextFieldSubtitle": "프롬프트에 따라 텍스트를 생성하기 위해 AI 텍스트 필드를 사용하려면 {plan} 요금제로 업그레이드하세요.",
     "upgradeToUseAiButtonField": "AI 버튼 필드를 사용하려면 업그레이드하세요",
-    "upgradeToUseAiButtonFieldSubtitle": "{plan} 플랜으로 업그레이드하면 AI Button이 NocoAI의 레코드 데이터를 사용하여 여러 필드를 자동으로 채울 수 있습니다."
+    "upgradeToUseAiButtonFieldSubtitle": "{plan} 플랜으로 업그레이드하면 AI Button이 NocoAI의 레코드 데이터를 사용하여 여러 필드를 자동으로 채울 수 있습니다.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "다른 뷰의 설정을 복사하는 기능을 사용하려면 {plan} 요금제로 업그레이드하세요."
   },
   "general": {
     "script": "스크립트",
@@ -203,7 +204,7 @@
     "addLookupField": "{count} 조회 필드 추가",
     "addLookupFieldPlural": "{count} 조회 필드 추가",
     "addRollupField": "{count} 롤업 필드 추가",
-    "addRollupFieldPlural": "{count}개의 롤업 필드 추가",
+    "addRollupFieldPlural": "{count} 롤업 필드 추가",
     "style": "스타일",
     "label": "라벨",
     "role": "역할",
@@ -291,6 +292,7 @@
     "showMenu": "메뉴 표시",
     "hideMenu": "메뉴 숨기기",
     "addAll": "모두 추가",
+    "selectAll": "전체 선택",
     "removeAll": "모두 제거",
     "signUp": "가입하기",
     "signIn": "로그인",
@@ -443,7 +445,8 @@
     "overview": "개요",
     "baseType": "베이스 유형",
     "beta": "베타",
-    "selected": "선택됨"
+    "selected": "선택됨",
+    "notice": "Notice"
   },
   "objects": {
     "script": "스크립트",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "조직 수준 소유자",
       "orgLevelCreator": "조직 수준 생성자",
       "orgLevelViewer": "조직 수준 뷰어"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "SQL 보기",
     "rowHeight": "행 높이",
@@ -648,6 +671,25 @@
     "deleteAllRecordDlg": {
       "subtitle": "이 뷰에 있는 선택된 {rowCount}개의 항목을 모두 삭제하시겠습니까?",
       "warning": "이 작업은 실행 취소할 수 없습니다."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "필드 표시여부",
+      "fieldOrder": "필드 순서",
+      "columnWidth": "열 너비",
+      "rowHeight": "행 높이",
+      "filterCondition": "필터 조건",
+      "group": "그룹",
+      "sort": "정렬",
+      "rowColoring": "행 색칠",
+      "copyAnotherViewConfig": "다른 뷰의 구성 보기",
+      "selectConfigurationToCopy": "복사할 구성을 선택하세요",
+      "selectViewToCopyFrom": "복사할 뷰를 선택하세요",
+      "copyConfigurationFromAnotherView": "다른 뷰에서 구성 복사",
+      "notSupportedByViewType": "{view} 뷰 유형에서는 지원되지 않습니다",
+      "viewConfigurationCopied": "뷰 구성 복사에 성공했습니다",
+      "errorOccuredWhileCopyingViewConfiguration": "뷰 구성을 복사하는 동안 오류가 발생했습니다",
+      "copyFromAnotherView": "다른 뷰에서 복사",
+      "copyFromAView": "뷰에서 복사"
     }
   },
   "datatype": {
@@ -703,6 +745,7 @@
     "isNotNull": "null 값이 아님"
   },
   "title": {
+    "externalIntegrations": "외부 연동",
     "mcpServer": "MCP 서버",
     "accessRestricted": "접근 제한됨",
     "editTablePermissions": "테이블 권한 편집",
@@ -915,18 +958,19 @@
     "baseTypePrivateSubtext": "초대 전용 베이스입니다. 본인만 멤버를 보고 관리할 수 있습니다.",
     "baseTypeTabSubtext": "이 베이스를 보고 상호 작용할 수 있는 사용자를 제어합니다. 개인 정보 보호 요구 사항에 맞는 액세스 수준을 선택합니다.",
     "baseTypeSettingsDefaultSubtext": "작업 영역의 모든 사용자는 자신의 역할에 따라 이 베이스에 액세스할 수 있습니다.",
-    "baseTypeSettingsPrivateSubtext": "이 베이스에 초대된 사용자와 멤버만 프로젝트를 보고 상호 작용할 수 있습니다.",
+    "baseTypeSettingsPrivateSubtext": "오직 당신과 이 베이스에 초대된 멤버만이 베이스를 보고 상호 작용할 수 있습니다.",
     "privateBase": "개인 베이스",
-    "privateBaseAlertDescription": "이 베이스는 초대받은 사람만 참여할 수 있으며, 이 베이스에 초대된 멤버만 액세스하고 상호 작용할 수 있습니다. 모든 기본 소유자는 다른 사용자를 초대할 수 있습니다",
+    "privateBaseAlertDescription": "이 베이스는 초대 전용입니다. 즉, 이 베이스에 초대된 멤버만 접근하고 상호작용할 수 있습니다. 베이스 소유자는 누구나 다른 멤버를 초대할 수 있습니다",
     "thisPrivateBaseHasBeenLocked": "이 개인 베이스는 잠겨 있습니다.",
     "thisPrivateBaseHasBeenLockedSubtext": "잠금을 해제하려면 {plan} 요금제로 업그레이드하거나 이 베이스를 공유 베이스로 전환하세요.",
     "mOfNFieldsHaveCustomPermissions": "{m}/{n} 필드에는 사용자 지정 권한이 있습니다",
-    "cancelSubscriptionBeforeDeletingWorkspace": "작업 영역을 삭제하기 전에 구독 취소",
+    "cancelSubscriptionBeforeDeletingWorkspace": "작업 공간을 삭제하기 전에 구독을 취소하세요",
     "cancelSubscriptionBeforeDeletingWorkspaceSubtext": "이 작업 영역에는 활성 구독이 있습니다. 삭제를 진행하기 전에 검토하고 취소하십시오.",
     "confirmLeaveWorkspaceTitle": "이 작업공간에서 나가시겠습니까?",
     "confirmLeaveWorkspaceSubtile": "이 작업 공간을 나가면 작업 공간 내의 모든 베이스와 데이터에 접근할 수 없게 됩니다. 다시 참여하려면 초대장이 필요합니다.",
     "confirmRemoveMemberFromWorkspaceTitle": "작업 공간에서 사용자를 제거하시겠습니까?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "제거하면 해당 사용자는 이 작업 공간 내의 모든 베이스와 데이터에 접근할 수 없게 됩니다. 다시 참여하려면 초대장이 필요합니다."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "제거하면 해당 사용자는 이 작업 공간 내의 모든 베이스와 데이터에 접근할 수 없게 됩니다. 다시 참여하려면 초대장이 필요합니다.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
     "hideEditor": "편집기 숨기기",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "스크립트 ID: {scriptId}",
     "dashboardIdColon": "대시보드 ID: {dashboardId}",
     "viewIdColon": "뷰 ID: {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "받는 사람",
     "subject": "제목",
     "body": "내용",
@@ -1185,18 +1230,19 @@
     "clickToHide": "클릭하여 숨김",
     "clickToDownload": "클릭하여 다운로드",
     "forRole": "역할",
-    "clickToCopy": "복사하기",
-    "clickToCopyTableID": "클릭하여 테이블 ID 복사",
+    "clickToCopy": "복사하려면 클릭",
+    "clickToCopyTableID": "테이블 ID를 복사하려면 클릭",
     "clickToCopyBaseID": "클릭하여 베이스 ID를 복사하세요",
-    "clickToCopyScriptID": "스크립트 ID를 복사하려면 클릭하십시오",
+    "clickToCopyScriptID": "스크립트 ID를 복사하려면 클릭",
     "clickToCopyDashboardID": "대시보드 ID를 복사하려면 클릭하세요",
     "clickToCopyViewID": "클릭하여 뷰 ID 복사",
+    "clickToCopyExtensionID": "확장 ID를 복사하려면 클릭하세요",
     "viewMode": "뷰 모드",
-    "assignAsPersonalView": "개인 뷰로 할당",
-    "reAssignView": "뷰 재할당",
+    "assignAsPersonalView": "개인 뷰로 지정",
+    "reAssignView": "개인 뷰 재지정",
     "reAssignThisView": "이 뷰 재할당",
     "searchUsers": "사용자 검색",
-    "superAdmin": "최고 운영자",
+    "superAdmin": "최고 관리자",
     "allTables": "모든 테이블",
     "allScripts": "모든 스크립트",
     "allDashboards": "모든 대시보드",
@@ -1498,7 +1544,8 @@
     "emptyScript": "빈 스크립트",
     "enterFullscreen": "전체 화면으로 전환",
     "exitFullscreen": "전체 화면 종료",
-    "selectRole": "권한 선택"
+    "selectRole": "권한 선택",
+    "copyConfiguration": "뷰 복사"
   },
   "activity": {
     "clickToResolve": "클릭하여 해결하세요",
@@ -1889,7 +1936,15 @@
     "filterByLimitExceeded": "한도 초과 기준 필터링",
     "groupByLimitExceeded": "그룹별 제한 초과",
     "youDoNotHavePermissionToPasteIntoThisField": "이 필드에 붙여넣을 권한이 없습니다",
-    "pasteOperationLimitedToMaxRows": "붙여넣기 작업이 최대 {max}개 행으로 제한되었습니다. 추가 행은 잘렸습니다."
+    "pasteOperationLimitedToMaxRows": "붙여넣기 작업이 최대 {max}개 행으로 제한되었습니다. 추가 행은 잘렸습니다.",
+    "onlyOwnerOrCreatorCanReAssign": "소유자 또는 작성자만 재할당할 수 있습니다",
+    "onlyViewOwnerCanAssignAsPersonalView": "개인 뷰로 할당할 수 있는 것은 뷰 소유자뿐입니다",
+    "onlyViewOwnerCanCopyViewConfig": "뷰 소유자만 뷰 구성을 복사할 수 있습니다",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "구성을 복사하려면 최소 하나 이상의 기존 뷰가 필요합니다. 이 옵션을 활성화하려면 먼저 뷰를 만드세요.",
+    "extensionAccessRestrictionTooltip": "이 확장 기능은 \"{minAccessRole}\" 이상의 액세스 권한을 가진 사용자만 사용할 수 있습니다. 현재 기본 역할은 \"{currentRole}\"입니다.",
+    "youDoNotHaveSufficientPermissionToAddExtension": "확장 기능을 추가할 수 있는 권한이 없습니다",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "이 확장 기능을 구성할 수 있는 권한이 없습니다",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "이 작업을 수행할 수 있는 권한이 없습니다"
   },
   "placeholder": {
     "searchIcons": "아이콘 검색",
@@ -1979,6 +2034,7 @@
     "manageConnections": "연동된 외부 서비스를 관리합니다.",
     "invalidConfiguration": "잘못된 버튼 구성",
     "invalidColumnConfiguration": "잘못된 필드 구성",
+    "buttonTypeIsMissing": "버튼 유형이 없습니다",
     "invalidTheme": "유효한 테마 선택",
     "invalidColor": "유효한 색상을 선택",
     "invalidType": "버튼 유형은 'webhook' 또는 'url'일 수 있습니다.",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "마무리하지 않고 떠나시겠습니까?",
       "leaveWithoutFinishingConfirmation": "변경 사항은 자동으로 저장되지만 여전히 편집 모드에 있습니다.",
       "matchedByButtonLabel": "단추 레이블로 일치",
-      "matchedByFieldDescription": "필드 설명으로 일치"
+      "matchedByFieldDescription": "필드 설명으로 일치",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "MCP 토큰을 삭제하지 못했습니다",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "표시되는 필드에 대한 잘못된 검색 쿼리",
       "invalidSearchQueryForDisplayField": "표시 필드에 대한 잘못된 검색 쿼리",
       "promptHasDeletedColumn": "프롬프트에서 열({columns})을 삭제했습니다",
-      "errorOccuredWhileDroppingAttachments": "첨부 파일을 삭제하는 동안 오류가 발생했습니다"
+      "errorOccuredWhileDroppingAttachments": "첨부 파일을 삭제하는 동안 오류가 발생했습니다",
+      "unableToLoadFeed": "피드를 불러올 수 없습니다"
     },
     "toast": {
       "exportMetadata": "베이스 메타 데이터를 성공적으로 내보냈습니다",

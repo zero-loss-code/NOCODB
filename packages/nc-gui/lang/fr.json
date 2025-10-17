@@ -108,7 +108,7 @@
     "upgradeToAddCustomValidationSubtitle": "Ajoutez des validations personnalisées en passant votre espace de travail au plan {plan}.",
     "upgradeToAddCustomUrlSubtitle": "Créez une URL personnalisée en passant votre espace de travail au plan {plan}.",
     "upgradeToAccessPersonalViewSubtitle": "Accédez à la vue personnelle en passant votre espace de travail au plan {plan}.",
-    "upgradeToAccessAssignAsPersonalViewSubtitle": "Acc\u0000e9dez \u0000e0 la fonctionnalit\u0000e9 d'assignation comme vue personnelle en passant votre espace de travail au plan {plan}.",
+    "upgradeToAccessAssignAsPersonalViewSubtitle": "Accédez à la fonctionnalité d'assignation comme vue personnelle en passant votre espace de travail au plan {plan}.",
     "upgradeToAccessReassignViewSubtitle": "Accédez à la fonctionnalité de réaffectation de vue en passant votre espace de travail au plan {plan}.",
     "updateToAddRecordFormView": "Ce formulaire n'accepte plus de soumissions",
     "updateToAddRecordFormViewSubtitle": "You’ve reached the limit for number of records on your {activePlan} plan. Upgrade to increase your record limit.",
@@ -117,14 +117,14 @@
     "planLimitReached": "Limit reached: Upgrade Plan",
     "planLimitReachedSubtitle": "Passez à une version supérieure pour ajouter davantage d'enregistrements",
     "upgradeToAddLimitRecordSelection": "Pour limiter la sélection d'enregistrements à l'aide de filtres, veuillez passer au plan {plan}.",
-    "upgradeToIncludeLinkedRecordsThatMeetSpecificConditions": "Pour inclure les enregistrements li\u0000e9s qui r\u0000e9pondent \u0000e0 des conditions sp\u0000e9cifiques, veuillez passer au plan {plan}.",
+    "upgradeToIncludeLinkedRecordsThatMeetSpecificConditions": "Pour inclure les enregistrements liés qui répondent à des conditions spécifiques, veuillez passer au plan {plan}.",
     "upgradeToAdd": "Passez à une version supérieure pour ajouter",
     "requestUpgradeToAdd": "Demander la mise à niveau pour ajouter",
     "upgradeToAddMoreExtensions": "Vous êtes actuellement sur le plan Gratuit, qui permet seulement une extension. Passez à une version supérieure pour débloquer des extensions illimitées.",
     "upgradeToAddMoreScripts": "Vous êtes actuellement sur le plan Gratuit, qui n'autorise qu'un seul script. Passez à une offre supérieure pour débloquer un nombre illimité de scripts.",
     "upgradeToAddMoreDashboards": "You're currently on the Free plan, which allows only one dashboard. Upgrade to unlock unlimited dashboards.",
-    "upgradeToAddMoreScriptsSubtitle": "Vous \u0000eates actuellement sur le plan Gratuit, qui n'autorise qu'un seul script par workspace. Passez \u0000e0 un plan sup\u0000e9rieur pour d\u0000e9bloquer un nombre illimit\u0000e9 de scripts.",
-    "upgradeToAddMoreDashboardsSubtitle": "Vous \u0000eates actuellement sur le plan Gratuit, qui n'autorise qu'un seul tableau de bord par workspace. Passez \u0000e0 un plan sup\u0000e9rieur pour d\u0000e9bloquer un nombre illimit\u0000e9 de tableaux de bord.",
+    "upgradeToAddMoreScriptsSubtitle": "Vous êtes actuellement sur le plan Gratuit, qui n'autorise qu'un seul script par workspace. Passez à un plan supérieur pour débloquer un nombre illimité de scripts.",
+    "upgradeToAddMoreDashboardsSubtitle": "Vous êtes actuellement sur le plan Gratuit, qui n'autorise qu'un seul tableau de bord par workspace. Passez à un plan supérieur pour débloquer un nombre illimité de tableaux de bord.",
     "upgradeToAccessWsAudit": "Passez à une version supérieure pour accéder à l'audit de l'espace de travail",
     "upgradeToAccessWsAuditSubtitle": "Upgrade to the {plan} plan to enable workspace audit logs and efficiently monitor key activities.",
     "upgradeToAddMoreAttachments": "Passez à une version supérieure pour ajouter plus de pièces jointes",
@@ -181,7 +181,8 @@
     "upgradeToUseAiTextField": "Upgrade to use AI Text fields",
     "upgradeToUseAiTextFieldSubtitle": "Upgrade to the {plan} plan to use AI Text fields to generate text based on your prompt.",
     "upgradeToUseAiButtonField": "Upgrade to use AI Button fields",
-    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically."
+    "upgradeToUseAiButtonFieldSubtitle": "Upgrade to the {plan} plan to let AI Button use record data with NocoAI to fill multiple fields automatically.",
+    "upgradeToAccessCopyViewConfigFromAnotherViewSubtitle": "Upgrade to the {plan} plan to access copy view configuration from another view feature."
   },
   "general": {
     "script": "Script",
@@ -291,6 +292,7 @@
     "showMenu": "Afficher le menu",
     "hideMenu": "Masquer le menu",
     "addAll": "Tout ajouter",
+    "selectAll": "Select all",
     "removeAll": "Tout retirer",
     "signUp": "Inscription",
     "signIn": "Connexion",
@@ -443,7 +445,8 @@
     "overview": "Aper\u0000e7u",
     "baseType": "Type de base",
     "beta": "B\u0000eata",
-    "selected": "selected"
+    "selected": "selected",
+    "notice": "Notice"
   },
   "objects": {
     "script": "Script",
@@ -508,6 +511,26 @@
       "orgLevelOwner": "Propriétaire au niveau de l'organisation",
       "orgLevelCreator": "Créateur au niveau de l'organisation",
       "orgLevelViewer": "Visualiseur de niveau d'organisation"
+    },
+    "roleDescription": {
+      "workspace-level-owner": "Has full control over all workspace bases, settings, and billing",
+      "workspace-level-creator": "Can create, configure, and edit all bases within the workspace",
+      "workspace-level-editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "workspace-level-commenter": "Can view and comment on records within workspace bases",
+      "workspace-level-viewer": "Can only view records within workspace bases",
+      "workspace-level-no-access": "No access to this workspace",
+      "owner": "Has full control over the base, including configuration and deletion rights",
+      "creator": "Can fully configure the base but cannot delete it",
+      "editor": "Can add, edit, and delete records, but cannot modify base configurations",
+      "commenter": "Can view and comment on records within the base",
+      "viewer": "Can only view records within the base",
+      "no-access": "No access to this base",
+      "super": "Full access to all",
+      "org-level-creator": "Can fully configure and edit bases",
+      "org-level-viewer": "Can only view records in bases",
+      "cloud-org-level-owner": "Full access to organization and workspaces",
+      "cloud-org-level-creator": "Can create and manage domains, users and workspaces",
+      "cloud-org-level-viewer": "Can only view organization and workspaces"
     },
     "sqlView": "Vue SQL",
     "rowHeight": "Hauteur des lignes",
@@ -648,6 +671,25 @@
     "deleteAllRecordDlg": {
       "subtitle": "Are you sure you want to delete all selected {rowCount} records present in this view?",
       "warning": "This action cannot be undone."
+    },
+    "copyViewConfig": {
+      "fieldVisibility": "Field visibility",
+      "fieldOrder": "Field order",
+      "columnWidth": "Column width",
+      "rowHeight": "Row height",
+      "filterCondition": "Filter condition",
+      "group": "Group",
+      "sort": "Sort",
+      "rowColoring": "Row coloring",
+      "copyAnotherViewConfig": "Copy another view's configuration",
+      "selectConfigurationToCopy": "Select configuration(s) to copy",
+      "selectViewToCopyFrom": "Select view to copy from",
+      "copyConfigurationFromAnotherView": "Copy configuration from another view",
+      "notSupportedByViewType": "Not supported by {view} view type",
+      "viewConfigurationCopied": "View configuration copied successfully",
+      "errorOccuredWhileCopyingViewConfiguration": "An error occurred while copying view configuration",
+      "copyFromAnotherView": "Copy from another view",
+      "copyFromAView": "Copy from a view"
     }
   },
   "datatype": {
@@ -703,6 +745,7 @@
     "isNotNull": "est non null"
   },
   "title": {
+    "externalIntegrations": "External Integrations",
     "mcpServer": "MCP Server",
     "accessRestricted": "Acc\u0000e8s restreint",
     "editTablePermissions": "Modifier les permissions de la table",
@@ -926,7 +969,8 @@
     "confirmLeaveWorkspaceTitle": "Are you sure you want to leave this workspace?",
     "confirmLeaveWorkspaceSubtile": "If you leave this workspace, you will lose access to all the bases and data within this workspace. You’ll need an invitation to rejoin.",
     "confirmRemoveMemberFromWorkspaceTitle": "Are you sure you want to remove member from workspace?",
-    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin."
+    "confirmRemoveMemberFromWorkspaceSubtitle": "If you remove, they will lose access to all bases and data within this workspace. They’ll need an invitation to rejoin.",
+    "changeWorkspaceRoleTo": "Change Workspace Role to"
   },
   "labels": {
     "hideEditor": "Hide Editor",
@@ -1148,6 +1192,7 @@
     "scriptIdColon": "ID DE SCRIPT : {scriptId}",
     "dashboardIdColon": "ID TABLEAU DE BORD\u0000a0: {dashboardId}",
     "viewIdColon": "ID DE VUE : {viewId}",
+    "extensionIdColon": "ID: {extensionId}",
     "toAddress": "Vers l'adresse",
     "subject": "Objet",
     "body": "Corps",
@@ -1191,6 +1236,7 @@
     "clickToCopyScriptID": "Cliquer pour copier l'ID du script",
     "clickToCopyDashboardID": "Cliquer pour copier l'ID du tableau de bord",
     "clickToCopyViewID": "Cliquer pour copier l'ID de la vue",
+    "clickToCopyExtensionID": "Click to copy Extension ID",
     "viewMode": "Mode d'affichage",
     "assignAsPersonalView": "Assigner comme vue personnelle",
     "reAssignView": "Réassigner la vue",
@@ -1498,7 +1544,8 @@
     "emptyScript": "Script vide",
     "enterFullscreen": "Enter fullscreen",
     "exitFullscreen": "Exit fullscreen",
-    "selectRole": "Select Role"
+    "selectRole": "Select Role",
+    "copyConfiguration": "Copy configuration"
   },
   "activity": {
     "clickToResolve": "Cliquer pour résoudre",
@@ -1889,7 +1936,15 @@
     "filterByLimitExceeded": "Filter by limit exceeded",
     "groupByLimitExceeded": "Group by limit exceeded",
     "youDoNotHavePermissionToPasteIntoThisField": "You do not have permission to paste into this field",
-    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated."
+    "pasteOperationLimitedToMaxRows": "Paste operation limited to {max} rows. Additional rows were truncated.",
+    "onlyOwnerOrCreatorCanReAssign": "Only owner or creator can re-assign",
+    "onlyViewOwnerCanAssignAsPersonalView": "Only view owner can assign as personal view",
+    "onlyViewOwnerCanCopyViewConfig": "Only view owner can copy view configuration",
+    "youNeedAtLeastOneExistingViewToCopyConfigurations": "You need at least one existing view to copy configurations. Create a view first to enable this option.",
+    "extensionAccessRestrictionTooltip": "This extension is only available to users with \"{minAccessRole}\" or higher access. Your current base role is \"{currentRole}\".",
+    "youDoNotHaveSufficientPermissionToAddExtension": "You do not have sufficient permission to add extension",
+    "youDoNotHaveSufficientPermissionToConfigureThisExtension": "You do not have sufficient permission to configure this extension",
+    "youDoNotHaveSufficientPermissionToPerformThisAction": "You do not have sufficient permission to perform this action"
   },
   "placeholder": {
     "searchIcons": "Rechercher des icônes",
@@ -1979,6 +2034,7 @@
     "manageConnections": "Gérez les connexions pour vos intégrations.",
     "invalidConfiguration": "Configuration du bouton invalide",
     "invalidColumnConfiguration": "Configuration de champ invalide",
+    "buttonTypeIsMissing": "Button type is missing",
     "invalidTheme": "Sélectionnez un thème valide",
     "invalidColor": "Sélectionnez une couleur valide",
     "invalidType": "Le type de bouton peut être 'webhook' ou 'url'",
@@ -2329,7 +2385,8 @@
       "leaveWithoutFinishing": "Quitter sans terminer\u0000a0?",
       "leaveWithoutFinishingConfirmation": "Vos modifications sont enregistr\u0000e9es automatiquement, mais vous \u0000eates toujours en mode \u0000e9dition.",
       "matchedByButtonLabel": "Correspondance par le nom du bouton",
-      "matchedByFieldDescription": "Correspondance par la description du champ"
+      "matchedByFieldDescription": "Correspondance par la description du champ",
+      "workspaceRoleUpdateNotice": "Changing a user’s workspace role will also update user’s access to bases where they do not have explict roles."
     },
     "error": {
       "failedToDeleteMcpToken": "\u0000c9chec de la suppression du jeton MCP",
@@ -2452,7 +2509,8 @@
       "invalidSearchQueryForVisibleFields": "Requ\u0000eate de recherche invalide pour les champs visibles",
       "invalidSearchQueryForDisplayField": "Requ\u0000eate de recherche invalide pour le champ d'affichage",
       "promptHasDeletedColumn": "Prompt has deleted column(s): {columns}",
-      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments"
+      "errorOccuredWhileDroppingAttachments": "Error occured while dropping attachments",
+      "unableToLoadFeed": "Unable to load feed"
     },
     "toast": {
       "exportMetadata": "Les métadonnées de projet sont exportées avec succès",
